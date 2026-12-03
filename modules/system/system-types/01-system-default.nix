@@ -19,5 +19,6 @@
       "nix-command"
       "flakes"
     ];
+    nix.registry.nixpkgs.flake = inputs.nixpkgs;
   };
 }
