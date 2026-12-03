@@ -31,6 +31,7 @@
         "com.github.flxzt.rnote" # handwritten notes
         "com.github.jeromerobert.pdfarranger"
         "com.invoiceninja.InvoiceNinja" # invoices
+        "io.gitlab.ilshat_apps.manuscript" # markdown editor/viewer
       ];
     };
 }
